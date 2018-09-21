@@ -1,4 +1,4 @@
-This example describes, how PushServer is configured in an ASP.NET Web Application using EntityFrameworkCore to persist push subscriptions.
+This example describes how PushServer is configured in an ASP.NET Web Application using EntityFrameworkCore to persist push subscriptions.
 # Installation
 The following packages need to be added to the project:
 ~~~
