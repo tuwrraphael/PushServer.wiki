@@ -21,6 +21,8 @@ services.AddPushServer()
 ~~~
 I tend to use SqlLite
 ~~~c#
+var connectionString = $"Data Source={HostingEnvironment.WebRootPath}\\App_Data\\pushservice.db";
+var migrationsAssembly = typeof(Startup).GetTypeInfo().Assembly.GetName().Name;
 services.AddPushServer()
   .AddConfigurationStore(builder =>
     builder.UseSqlite(connectionString, sql => sql.MigrationsAssembly(migrationsAssembly)))
