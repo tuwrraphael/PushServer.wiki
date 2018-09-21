@@ -1,1 +1,1 @@
-Welcome to the PushServer wiki!
+[Getting Started](https://github.com/tuwrraphael/PushServer/wiki/Getting-Started)
